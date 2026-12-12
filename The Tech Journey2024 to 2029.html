@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>The Tech Journey: 2024 to 2029</title>
+<meta name="claude:search" content="An interactive English website about how technology evolved: what happened in the last three years, where tech stands now, and what is expected in the next three years. Tabs for each period, filters by field (AI, chips, energy, space and quantum, health, networks and security), plus a list of resources and learning links. Light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--text:#14182b;--muted:#5b6280;--line:#e1e4ef;--accent:#4f46e5;--accent2:#0ea5a4;--chip:#eef0fb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--surface:#161a30;--text:#eceefb;--muted:#9aa2c7;--line:#262b4a;--accent:#8b86ff;--accent2:#2dd4bf;--chip:#1f2442;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1020;--surface:#161a30;--text:#eceefb;--muted:#9aa2c7;--line:#262b4a;--accent:#8b86ff;--accent2:#2dd4bf;--chip:#1f2442;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.7}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
+nav b{margin-inline-end:auto;white-space:nowrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hero{padding:70px 0 50px;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.2;margin:0 0 14px;font-weight:800;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;margin:0 auto 24px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;padding:10px 22px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:10px 0 50px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.92rem}
+section{padding:30px 0}
+h2{font-size:1.8rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.tabs,.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab,.chip{border:1px solid var(--line);background:var(--chip);color:var(--text);padding:8px 18px;border-radius:999px;font:inherit;cursor:pointer;font-weight:600}
+.tab[aria-selected="true"],.chip[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:6px 0;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.78rem;padding:1px 10px;border-radius:999px;background:var(--chip);color:var(--accent);font-weight:600}
+.note{margin-top:18px;padding:14px 18px;border-inline-start:4px solid var(--accent2);background:var(--surface);border-radius:10px;color:var(--muted);font-size:.95rem}
+.res a.card{display:block;text-decoration:none;color:inherit}
+.res a.card:hover{border-color:var(--accent)}
+.res h3{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>⚡ The Tech Journey</b><a href="#timeline">Timeline</a><a href="#res">Resources</a><a href="#skills">Start learning</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<h1>Technology: where it was, where it is, where it’s going</h1>
+<p>A quick tour from 2024 to 2029: what changed in the last three years, where we stand today, and what is expected next, with sources you can follow yourself.</p>
+<a class="btn" href="#timeline">Start the journey</a>
+</div></header>
+
+<main class="wrap">
+<div class="stats">
+<div class="stat"><strong>2024–2026</strong><span>The years AI became an everyday tool</span></div>
+<div class="stat"><strong>6 fields</strong><span>AI, chips, energy, space, health, networks</span></div>
+<div class="stat"><strong>2027–2029</strong><span>The forecast years (not guaranteed)</span></div>
+</div>
+
+<section id="timeline">
+<h2>Interactive timeline</h2>
+<p class="sub">Pick a period, then filter by field.</p>
+<div class="tabs" role="tablist" id="tabs">
+<button class="tab" role="tab" data-p="past" aria-selected="true">⏪ Last 3 years (2024–2026)</button>
+<button class="tab" role="tab" data-p="now" aria-selected="false">📍 Right now</button>
+<button class="tab" role="tab" data-p="future" aria-selected="false">⏩ Next 3 years (2027–2029)</button>
+</div>
+<div class="chips" id="chips">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="ai" aria-pressed="false">AI</button>
+<button class="chip" data-f="chips" aria-pressed="false">Chips &amp; devices</button>
+<button class="chip" data-f="energy" aria-pressed="false">Energy &amp; mobility</button>
+<button class="chip" data-f="space" aria-pressed="false">Space &amp; quantum</button>
+<button class="chip" data-f="health" aria-pressed="false">Health</button>
+<button class="chip" data-f="net" aria-pressed="false">Networks &amp; security</button>
+</div>
+<div class="grid" id="grid"></div>
+<div class="note" id="note"></div>
+</section>
+
+<section id="res" class="res">
+<h2>Resources to follow</h2>
+<p class="sub">Trusted sites and reports so you can verify things yourself and stay current.</p>
+<div class="grid">
+<a class="card" href="https://aiindex.stanford.edu/report/" target="_blank" rel="noopener"><span class="tag">Report</span><h3>Stanford AI Index</h3><p>An annual, data-driven report on the state of AI: research, investment, policy.</p></a>
+<a class="card" href="https://ourworldindata.org/artificial-intelligence" target="_blank" rel="noopener"><span class="tag">Data</span><h3>Our World in Data</h3><p>Open charts on AI, energy and technology trends over time.</p></a>
+<a class="card" href="https://www.technologyreview.com/" target="_blank" rel="noopener"><span class="tag">News</span><h3>MIT Technology Review</h3><p>Deep analysis, plus an annual list of breakthrough technologies.</p></a>
+<a class="card" href="https://arstechnica.com/" target="_blank" rel="noopener"><span class="tag">News</span><h3>Ars Technica</h3><p>In-depth coverage of hardware, science and tech policy.</p></a>
+<a class="card" href="https://www.iea.org/energy-system/electricity" target="_blank" rel="noopener"><span class="tag">Energy</span><h3>IEA</h3><p>International Energy Agency reports on electricity, data centers and electric vehicles.</p></a>
+<a class="card" href="https://arxiv.org/list/cs.AI/recent" target="_blank" rel="noopener"><span class="tag">Research</span><h3>arXiv: cs.AI</h3><p>The latest AI research papers, often before formal publication.</p></a>
+<a class="card" href="https://www.nist.gov/pqc" target="_blank" rel="noopener"><span class="tag">Security</span><h3>NIST: Post-Quantum Cryptography</h3><p>The new encryption standards designed to resist quantum computers.</p></a>
+<a class="card" href="https://artificialintelligenceact.eu/" target="_blank" rel="noopener"><span class="tag">Policy</span><h3>EU AI Act</h3><p>An explainer of the EU’s AI law and its implementation timeline.</p></a>
+</div>
+</section>
+
+<section id="skills" class="res">
+<h2>Want to learn? Start here</h2>
+<p class="sub">Free or low-cost courses and platforms.</p>
+<div class="grid">
+<a class="card" href="https://www.fast.ai/" target="_blank" rel="noopener"><span class="tag">AI</span><h3>fast.ai</h3><p>Practical deep learning courses without the academic overhead.</p></a>
+<a class="card" href="https://www.coursera.org/learn/machine-learning" target="_blank" rel="noopener"><span class="tag">Basics</span><h3>Machine Learning on Coursera</h3><p>The classic introduction to machine learning by Andrew Ng.</p></a>
+<a class="card" href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener"><span class="tag">Programming</span><h3>Harvard CS50</h3><p>One of the best free starting points for computer science.</p></a>
+<a class="card" href="https://roadmap.sh/" target="_blank" rel="noopener"><span class="tag">Roadmaps</span><h3>roadmap.sh</h3><p>Clear learning paths for web, cybersecurity, DevOps and more.</p></a>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">This page is a general overview of trends. Future items are estimates, not facts; check the sources above for exact figures.</div></footer>
+
+<script>
+var D={
+past:[
+["ai","AI","Generative AI went mainstream","Text, image, audio and video models entered work and school and became part of most apps."],
+["ai","AI","Reasoning models and agents","Models that think step by step appeared, along with tools that carry out multi-step tasks like coding and research."],
+["chips","Chips & devices","The AI chip boom","Demand for GPUs and data centers surged, and PCs and phones began shipping with built-in AI processors."],
+["energy","Energy & mobility","EVs and batteries","Electric vehicle adoption kept growing, battery costs kept falling, and solid-state battery trials began."],
+["space","Space & quantum","Quantum computing progressed","Google unveiled its Willow chip in December 2024, showing progress on quantum error correction."],
+["space","Space & quantum","Space got cheaper","Reusable rocket launches increased, and satellite-to-phone connectivity started to expand."],
+["health","Health","GLP-1 drugs and AI in medicine","New obesity and diabetes drugs reshaped the health conversation, while AI entered medical imaging and drug discovery."],
+["net","Networks & security","Rules and security standards","The EU AI Act entered into force in 2024, and NIST released its first post-quantum encryption standards."]],
+now:[
+["ai","AI","Agents doing real work","Coding and office assistants complete whole tasks under human supervision, and companies are moving pilots into production."],
+["ai","AI","The bottleneck: power and data","Growth is now limited by electricity, cooling and chip supply as much as by ideas."],
+["chips","Chips & devices","AI on the device","Phones and laptops run local models for privacy and speed instead of relying fully on the cloud."],
+["energy","Energy & mobility","Solar, grids and storage","Solar and battery storage are scaling fast, with renewed interest in small modular nuclear reactors for data centers."],
+["energy","Energy & mobility","Self-driving vehicles","Driverless taxi services operate in select cities and are expanding step by step."],
+["health","Health","AI in healthcare","Clinical note-taking and diagnostic support tools are spreading, alongside debates on privacy and accuracy."],
+["net","Networks & security","Cybersecurity meets AI","Attackers and defenders both use AI, and large organizations have started migrating to post-quantum cryptography."],
+["space","Space & quantum","Quantum still in the lab","The focus is reducing errors and building logical qubits; broad commercial use is still some way off."]],
+future:[
+["ai","AI","More autonomous agents","Agents are expected to run entire workflows in companies, making oversight, auditing and accountability more important."],
+["ai","AI","Smaller, cheaper models","Expect more efficient models that run locally, plus a wider range of specialized models."],
+["chips","Chips & devices","Smart glasses and robots","Expect broader trials of smart glasses and humanoid robots in factories and warehouses, mostly pilots at first."],
+["energy","Energy & mobility","Solid-state batteries and cleaner power","Early production of solid-state batteries is possible, and more solar and storage will be needed for data center demand."],
+["space","Space & quantum","Toward useful quantum computing","Expect early demonstrations with better error correction, with chemistry and materials as first applications."],
+["space","Space & quantum","Return to the Moon","Lunar exploration programs are expected to advance, though schedules are prone to delays."],
+["health","Health","More personalized medicine","AI-assisted drug design and wearables that track more advanced health indicators."],
+["net","Networks & security","Toward 6G and new encryption","6G standards are in progress with commercial launch expected around 2030, and wide migration to post-quantum encryption."]]
+};
+var N={past:"Events that have already happened through the end of 2026; details can vary by source.",now:"A general snapshot of late 2026. Follow the sources below for the latest news.",future:"These are expectations and likely trends, not confirmed facts. Reality usually surprises."};
+var p="past",f="all";
+function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function draw(){
+var h="";
+D[p].forEach(function(r){if(f==="all"||r[0]===f)h+='<div class="card"><span class="tag">'+esc(r[1])+'</span><h3>'+esc(r[2])+'</h3><p>'+esc(r[3])+'</p></div>'});
+document.getElementById("grid").innerHTML=h||'<div class="card"><p>No items in this field for this period.</p></div>';
+document.getElementById("note").textContent=N[p];
+}
+document.getElementById("tabs").addEventListener("click",function(e){var b=e.target.closest(".tab");if(!b)return;p=b.dataset.p;document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-selected",t===b)});draw()});
+document.getElementById("chips").addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;f=b.dataset.f;document.querySelectorAll(".chip").forEach(function(t){t.setAttribute("aria-pressed",t===b)});draw()});
+draw();
+</script>
+</body>
+</html>
